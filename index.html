@@ -25,20 +25,20 @@ ul.tabs {
   list-style-type: none;
   margin: 0;
   padding: 0;
-  background-color: #333333;
+  background-color: #080808;
 }
 
 
 ul.tabs li a {
   display: block;
-  color: #f1f1f1;
+  color: #f3eeee;
   padding: 14px 16px;
   text-decoration: none;
 }
 
 ul.tabs li a:hover {
-  background-color: #dddddd;
-  color: black;
+  background-color: #0a883a;
+  color: rgb(243, 241, 241);
 }
 </style>
 
@@ -54,8 +54,41 @@ ul.tabs li a:hover {
         background-color: rgb(6, 158, 64);
 
       }
+      div.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+div.flex-container > div {
+  margin: 10px;
+}
+
+@media screen and (max-width:600px) {
+  div.flex-container {
+    flex-direction: column;
+  }
+}
+</style>
   
     </style>     
+    <div class="flex-container">
+  <div>
+    <h2>Facts</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna.</p>
+  </div>
+
+  <div>
+    <h2>Que Es</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elementum magna tristique. Quisque vehicula, risus eget aliquam placerat, purus leo tincidunt eros, eget luctus quam orci in velit. Praesent scelerisque tortor sed accumsan convallis.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elementum magna tristique. Quisque vehicula, risus eget aliquam placerat, purus leo tincidunt eros, eget luctus quam orci in velit. Praesent scelerisque tortor sed accumsan convallis.</p>
+  </div>
+
+  <div>
+    <h2>Side</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elementum magna tristique.</p>
+  </div>  
+</div>
+
   </body>
 </html>
 
