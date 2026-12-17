@@ -55,20 +55,17 @@ ul.tabs li a:hover {
       body {
         background-color: rgba(7, 145, 60, 0.76);
 
-      }
-      div.flex-container {
-  display: flex;
-  flex-direction: row;
-}
+      
 
-div.flex-container > div {
+div.flex-container{
   margin: 10px;
 }
 
+</style>
 
-
-div footer {
-    background-color: black;
+<style>
+div.flex-container {
+    background-color: rgba(179, 7, 7, 0.74);
     color: white;
     text-align: center;
     padding: 20px;
@@ -76,8 +73,8 @@ div footer {
     box-sizing: border-box;
     clear: both;
     margin-top: 30px;
+    -ms-flex-item-align: end;
 }
-   
 </style>
   
 <div class="flex-container">
@@ -86,7 +83,7 @@ div footer {
     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna.</p>
   </div>
 
-    <div class="text">
+    <div>
       <h2>Welcome To Mexico</h2>
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elementum magna tristique. Quisque vehicula, risus eget aliquam placerat, purus leo tincidunt eros, eget luctus quam orci in velit.  scelerisque tortor sed accumsan convallis.</p>
       <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elemenPraesenttum magna tristique. Quisque vehicula, risus eget aliquam placerat, purus leo tincidunt eros, eget luctus quam orci in velit. Praesent scelerisque tortor sed accumsan convallis.</p>
@@ -95,10 +92,11 @@ div footer {
   <div class="container">
   <img src="images/flag.webp" width="600">
 </div>
-  
-<footer>
-  <p>Country Website Project</p>
-</footer>
+<div class="flex-container"></div>
+    <footer>
+    <p>Country Website Project</p>
+    </footer>
+</div>
 
 
   
