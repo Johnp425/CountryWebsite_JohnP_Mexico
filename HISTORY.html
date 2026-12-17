@@ -3,12 +3,7 @@
     <title>MEXICO</title>
   </head>
   <body>
-<ul class="tabs">
-  <li><a href="index.html">Homepage</a></li>
-  <li><a href="culture.html">Culture</a></li>
-  <li><a href="ATTRACTIONS.html">Attractions</a></li>
-  <li><a href="HISTORY.html">History</a></li>
-</ul>
+
 <style>
 body {
   margin: 0;
@@ -25,35 +20,56 @@ ul.tabs {
   list-style-type: none;
   margin: 0;
   padding: 0;
-  background-color: #333333;
+  background-color: #f7f6f6;
 }
 
 
 ul.tabs li a {
   display: block;
-  color: #f1f1f1;
+  color:brown;
   padding: 14px 16px;
   text-decoration: none;
 }
 
 ul.tabs li a:hover {
-  background-color: #dddddd;
-  color: black;
+  background-color: #0a883a;
+  color: rgb(243, 241, 241);
 }
 </style>
+
 <header>
   <h1>HISTORY</h1>
 </header>
-      <div class="banner">
-      <h1>HISTORY</h1>
-    </div>
 
-    <style>
+<ul class="tabs">
+  <li><a href="index.html">Homepage</a></li>
+  <li><a href="culture.html">Culture</a></li>
+  <li><a href="ATTRACTIONS.html">Attractions</a></li>
+  <li><a href="HISTORY.html">History</a></li>
+</ul>
+
+      <div class="banner">
+      <h1>History</h1>
+    </div>
+<style>
       body {
-        background-color: rgb(6, 158, 64);
+        background-color: rgba(7, 145, 60, 0.76);
 
       }
-  
-    </style>     
+      div.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+div.flex-container > div {
+  margin: 10px;
+}
+
+@media screen and (max-width:600px) {
+  div.flex-container {
+    flex-direction: column;
+  }
+}
+</style>
   </body>
 </html>

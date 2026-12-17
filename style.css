@@ -1,5 +1,5 @@
 .banner{
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: 'Frank n Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 
@@ -9,3 +9,14 @@
   display:flex;
   align-content:end;
 }
+
+
+
+.tabs li{
+  display:flex;
+  background-color:white;
+}
+.tabs li{
+  flex: 1;
+}
+

@@ -3,12 +3,7 @@
     <title>MEXICO</title>
   </head>
   <body>
-<ul class="tabs">
-  <li><a href="index.html">Homepage</a></li>
-  <li><a href="culture.html">Culture</a></li>
-  <li><a href="ATTRACTIONS.html">Attractions</a></li>
-  <li><a href="HISTORY.html">History</a></li>
-</ul>
+
 <style>
 body {
   margin: 0;
@@ -25,35 +20,112 @@ ul.tabs {
   list-style-type: none;
   margin: 0;
   padding: 0;
-  background-color: #333333;
+  background-color: #f7f6f6;
 }
 
 
 ul.tabs li a {
   display: block;
-  color: #f1f1f1;
+  color:brown;
   padding: 14px 16px;
   text-decoration: none;
 }
 
 ul.tabs li a:hover {
-  background-color: #dddddd;
-  color: black;
+  background-color: #0a883a;
+  color: rgb(243, 241, 241);
 }
 </style>
+
 <header>
   <h1>CULTURE</h1>
 </header>
-      <div class="banner">
-      <h1>MEXICO</h1>
-    </div>
 
-    <style>
+<ul class="tabs">
+  <li><a href="index.html">Homepage</a></li>
+  <li><a href="culture.html">Culture</a></li>
+  <li><a href="ATTRACTIONS.html">Attractions</a></li>
+  <li><a href="HISTORY.html">History</a></li>
+</ul>
+
+      <div class="banner">
+      <h1>Culture</h1>
+    </div>
+<style>
       body {
-        background-color: rgb(6, 158, 64);
+        background-color: rgba(7, 145, 60, 0.76);
 
       }
-  
-    </style>     
+      div.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+div.flex-container > div {
+  margin: 10px;
+}
+
+@media screen and (max-width:600px) {
+  div.flex-container {
+    flex-direction: column;
+  }
+}
+</style>
+
+<body>
+
+<div class="content">
+
+    <div class="section">
+        <h2>Mexican Traditions</h2>
+        <p>
+        Mexico has many important traditions that have been
+        passed down through generations. One famous celebration
+        is Día de los Muertos, also known as Day of the Dead.
+        Families remember loved ones by creating colorful
+        decorations, placing flowers, and sharing food.
+        </p>
+        <img src="images/dayofthedead.jpg" alt="Day of the Dead celebration">
+    </div>
+
+    <div class="section">
+        <h2>Mexican Food</h2>
+        <p>
+        Mexican food is popular around the world. Some famous
+        foods include tacos, tamales, enchiladas, and
+        quesadillas. Many traditional dishes use corn, beans,
+        tomatoes, peppers, and different spices.
+        </p>
+        <img src="images/mexicanfood.jpg" alt="Traditional Mexican food">
+    </div>
+
+    <div class="section">
+        <h2>Music and Dance</h2>
+        <p>
+        Music is an important part of Mexican culture.
+        Mariachi bands are famous for their traditional
+        instruments and colorful outfits. Traditional dances
+        are also performed during festivals and celebrations.
+        </p>
+        <img src="images/mariachi.jpg" alt="Mexican mariachi musicians">
+    </div>
+
+    <div class="section">
+        <h2>Mexican Clothing</h2>
+        <p>
+        Traditional Mexican clothing includes colorful
+        embroidered dresses called huipiles. Some traditional
+        outfits also include sombreros and charro suits.
+        Different regions have their own clothing styles.
+        </p>
+        <img src="images/mexicanclothing.jpg" alt="Traditional Mexican clothing">
+    </div>
+
+</div>
+
+<footer>
+    <p>Mexico Country Website Project</p>
+    <p>Explore and learn about Mexican culture!</p>
+</footer>
   </body>
 </html>
