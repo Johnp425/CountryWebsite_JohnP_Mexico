@@ -1,39 +1,40 @@
+
+<!DOCTYPE html>
 <html>
-  <head>
-    <title>MEXICO</title>
-  </head>
-  <body>
-
+<head>
+    <title>History of Mexico</title>
 <style>
-body {
-  margin: 0;
-  padding: 0;
-}
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #187504d1;
+            color: #333;
+        }
 
-header {
-  background-color: #be0909;
+        header {
+            background-color: #c71509;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 30px;
+        }
+nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+        }
+
+
+   nav a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            margin: 80px;
+        }
+
+nav a:hover {
+  background-color: rgba(7, 145, 60, 0.76);;
+  color: rgb(0, 0, 0);
   padding: 10px;
-  text-align: center;
-}
-ul.tabs {
-  display: flex;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #f7f6f6;
-}
-
-
-ul.tabs li a {
-  display: block;
-  color:brown;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-ul.tabs li a:hover {
-  background-color: #0a883a;
-  color: rgb(243, 241, 241);
+  
 }
 </style>
 
@@ -41,35 +42,117 @@ ul.tabs li a:hover {
   <h1>HISTORY</h1>
 </header>
 
-<ul class="tabs">
-  <li><a href="index.html">Homepage</a></li>
-  <li><a href="culture.html">Culture</a></li>
-  <li><a href="ATTRACTIONS.html">Attractions</a></li>
-  <li><a href="HISTORY.html">History</a></li>
-</ul>
+<nav>
+  <a href="index.html">Homepage</a></li>
+  <a href="culture.html">Culture</a></li>
+  <a href="ATTRACTIONS.html">Attractions</a></li>
+  <a href="HISTORY.html">History</a></li>
+</nav>
 
-      <div class="banner">
-      <h1>History</h1>
-    </div>
 <style>
-      body {
+      body{
         background-color: rgba(7, 145, 60, 0.76);
-
       }
-      div.flex-container {
-  display: flex;
-  flex-direction: row;
-}
+</style>
 
-div.flex-container > div {
-  margin: 10px;
-}
+<style>
+.container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
 
-@media screen and (max-width:600px) {
-  div.flex-container {
-    flex-direction: column;
-  }
+        .history {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #006847;
+        }
+
+        
+
+</style>
+
+<style>
+footer{
+    background-color: rgba(179, 7, 7, 0.896);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    clear: both;
+    margin-top: 30px;
 }
 </style>
-  </body>
+
+
+<div class="container">
+
+    <div class="history">
+        <h2>Ancient Civilizations</h2>
+        <p>
+        Mexico was home to many ancient civilizations,
+        including the Maya and Aztecs. These civilizations
+        built impressive cities, pyramids, and temples.
+        They were also skilled in mathematics, farming,
+        astronomy, and art.
+        </p>
+        <img src="images/pyr.jpeg" width="550">
+    </div>
+
+    <div class="history">
+        <h2>Spanish Conquest</h2>
+        <p>
+        In 1519, Spanish explorer Hernán Cortés arrived
+        in Mexico. He and his allies fought against the
+        Aztec Empire. By 1521, the Spanish had conquered
+        the Aztec capital, Tenochtitlan. Spain then ruled
+        Mexico for almost 300 years.
+        </p>
+        <img src="images/azt.jpeg" width="450">
+    </div>
+
+    <div class="history">
+        <h2>Mexican Independence</h2>
+        <p>
+        Mexico began its fight for independence in 1810.
+        A priest named Miguel Hidalgo helped start the
+        rebellion. After many years of fighting, Mexico
+        finally became independent from Spain in 1821.
+        </p>
+        <img src="images/pri.jpeg" width="400">
+    </div>
+
+    <div class="history">
+        <h2>Mexican Revolution</h2>
+        <p>
+        The Mexican Revolution started in 1910.
+        Many people wanted better rights, fair elections,
+        and land for farmers. The revolution changed
+        Mexico's government and society.
+        </p>
+        <img src="images/rev.jpeg" width="400">
+    </div>
+
+    <div class="history">
+        <h2>Modern Mexico</h2>
+        <p>
+        Today, Mexico is an independent country with a
+        rich history and culture. It is known for its
+        traditions, food, music, landmarks, and beautiful
+        cities. Mexico continues to grow and develop.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Mexico Country Website Project</p>
+</footer>
+
+</body>
 </html>

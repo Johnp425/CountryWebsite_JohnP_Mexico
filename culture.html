@@ -5,35 +5,37 @@
   <body>
 
 <style>
-body {
-  margin: 0;
-  padding: 0;
-}
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #187504d1;
+            color: #333;
+        }
 
-header {
-  background-color: #be0909;
+        header {
+            background-color: #c71509;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 30px;
+        }
+nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+        }
+
+
+   nav a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            margin: 80px;
+        }
+
+nav a:hover {
+  background-color: rgba(7, 145, 60, 0.76);;
+  color: rgb(0, 0, 0);
   padding: 10px;
-  text-align: center;
-}
-ul.tabs {
-  display: flex;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #f7f6f6;
-}
-
-
-ul.tabs li a {
-  display: block;
-  color:brown;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-ul.tabs li a:hover {
-  background-color: #0a883a;
-  color: rgb(243, 241, 241);
+  
 }
 </style>
 
@@ -41,39 +43,47 @@ ul.tabs li a:hover {
   <h1>CULTURE</h1>
 </header>
 
-<ul class="tabs">
-  <li><a href="index.html">Homepage</a></li>
-  <li><a href="culture.html">Culture</a></li>
-  <li><a href="ATTRACTIONS.html">Attractions</a></li>
-  <li><a href="HISTORY.html">History</a></li>
-</ul>
+<nav>
+  <a href="index.html">Homepage</a></li>
+  <a href="culture.html">Culture</a></li>
+  <a href="ATTRACTIONS.html">Attractions</a></li>
+  <a href="HISTORY.html">History</a></li>
+</nav>
 
-      <div class="banner">
-      <h1>Culture</h1>
-    </div>
 <style>
-      body {
+      body{
         background-color: rgba(7, 145, 60, 0.76);
-
       }
-      div.flex-container {
-  display: flex;
-  flex-direction: row;
-}
-
-div.flex-container > div {
-  margin: 10px;
-}
 </style>
 
 <style>
-footer {
-    background-color: rgba(179, 7, 7, 0.74);
-    color: white;
+.container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .culture {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #006847;
+        }
+
+        
+
+</style>
+
+<style>
+footer{
+    background-color: rgba(179, 7, 7, 0.896);
+    color: rgb(0, 0, 0);
     text-align: center;
     padding: 20px;
     width: 100%;
-    box-sizing: border-box;
     clear: both;
     margin-top: 30px;
 }
@@ -81,9 +91,9 @@ footer {
 
 <body>
 
-<div class="content">
+<div class="container">
 
-    <div class="section">
+    <div class="culture">
         <h2>Mexican Traditions</h2>
         <p>
         Mexico has many important traditions that have been
@@ -92,10 +102,10 @@ footer {
         Families remember loved ones by creating colorful
         decorations, placing flowers, and sharing food.
         </p>
-        <img src="images/dotd.jpeg" alt="Day of the Dead celebration">
+        <img src="images/dotd.jpeg" width="200" alt="Day of the Dead celebration">
     </div>
 <hr>
-    <div class="section">
+    <div class="culture">
         <h2>Mexican Food</h2>
         <p>
         Mexican food is popular around the world. Some famous
@@ -103,10 +113,10 @@ footer {
         quesadillas. Many traditional dishes use corn, beans,
         tomatoes, peppers, and different spices.
         </p>
-        <img src="images/dinner.webp" width="500" alt="Traditional Mexican food">
+        <img src="images/dinner.webp" width="250" alt="Traditional Mexican food">
     </div>
 <hr>
-    <div class="section">
+    <div class="culture">
         <h2>Music and Dance</h2>
         <p>
         Music is an important part of Mexican culture.
@@ -114,12 +124,12 @@ footer {
         instruments and colorful outfits. Traditional dances
         are also performed during festivals and celebrations.
         </p>
-          <img src="images/music.webp" width="500" alt="Mexican mariachi musicians" id="mariachi">
+          <img src="images/music.webp" width="300" alt="Mexican mariachi musicians" id="mariachi">
 
       </div>
         
 <hr>
-    <div class="section">
+    <div class="culture">
         <h2>Mexican Clothing</h2>
         <p>
         Traditional Mexican clothing includes colorful
@@ -127,7 +137,7 @@ footer {
         outfits also include sombreros and charro suits.
         Different regions have their own clothing styles.
         </p>
-        <img src="images/mexicanclothing.jpg" alt="Traditional Mexican clothing">
+        <img src="images/clothes.jpeg" width="200" alt="Traditional Mexican clothing">
     </div>
 
 </div>

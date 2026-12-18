@@ -5,35 +5,37 @@
   <body>
 
 <style>
-body {
-  margin: 0;
-  padding: 0;
-}
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #187504d1;
+            color: #333;
+        }
 
-header {
-  background-color: #be0909;
+        header {
+            background-color: #c71509;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 30px;
+        }
+nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+        }
+
+
+   nav a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            margin: 80px;
+        }
+
+nav a:hover {
+  background-color: rgba(7, 145, 60, 0.76);;
+  color: rgb(0, 0, 0);
   padding: 10px;
-  text-align: center;
-}
-ul.tabs {
-  display: flex;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #f7f6f6;
-}
-
-
-ul.tabs li a {
-  display: block;
-  color:brown;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-ul.tabs li a:hover {
-  background-color: #0a883a;
-  color: rgb(243, 241, 241);
+  
 }
 </style>
 
@@ -41,35 +43,106 @@ ul.tabs li a:hover {
   <h1>ATTRACTIONS</h1>
 </header>
 
-<ul class="tabs">
-  <li><a href="index.html">Homepage</a></li>
-  <li><a href="culture.html">Culture</a></li>
-  <li><a href="ATTRACTIONS.html">Attractions</a></li>
-  <li><a href="HISTORY.html">History</a></li>
-</ul>
+<nav>
+  <a href="index.html">Homepage</a>
+  <a href="culture.html">Culture</a>
+  <a href="ATTRACTIONS.html">Attractions</a>
+  <a href="HISTORY.html">History</a>
+</nav>
 
-      <div class="banner">
-      <h1>Attractions</h1>
-    </div>
 <style>
-      body {
+      body{
         background-color: rgba(7, 145, 60, 0.76);
-
       }
-      div.flex-container {
-  display: flex;
-  flex-direction: row;
-}
+</style>
+<style>
+        h2 {
+            text-align: center;
+            color: #006847;
+        }
 
-div.flex-container > div {
-  margin: 10px;
-}
+        .container {
+            display: flex;
+            gap: 25px;
+            padding: 25px;
+        }
 
-@media screen and (max-width:600px) {
-  div.flex-container {
-    flex-direction: column;
-  }
+        .atr {
+            background: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ff3030;
+        }
+
+        .atr img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .atr h3 {
+            color: #ce1126;
+        }
+
+      footer{
+    background-color: rgba(179, 7, 7, 0.896);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    clear: both;
+    margin-top: 30px;
 }
-</style>   
-  </body>
+    </style>
+
+
+<body>
+
+
+<div class="container">
+
+    <div class="atr">
+        <img src="images/chicken.jpeg">
+        <h3>Chichen Itza</h3>
+        <p>An ancient Mayan city famous for its
+        large pyramid and history.</p>
+    </div>
+
+    <div class="atr">
+        <img src="images/cancun.jpeg">
+        <h3>Cancun</h3>
+        <p>A beautiful beach destination with
+        clear blue water and resorts.</p>
+    </div>
+
+    <div class="atr">
+        <img src="images/tulum.jpeg">
+        <h3>Tulum</h3>
+        <p>A historic Mayan city located near
+        the beautiful Caribbean Sea.</p>
+    </div>
+
+    <div class="atr">
+        <img src="images/city.jpeg">
+        <h3>Mexico City</h3>
+        <p>Mexico's capital, filled with museums,
+        parks, and historic buildings.</p>
+    </div>
+
+    <div class="atr">
+        <img src="images/clay.jpeg">
+        <h3>Copper Canyon</h3>
+        <p>Amazing mountains, deep canyons,
+        and beautiful natural views.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Mexico Country Website Project</p>
+</footer>
+
+</body>
 </html>
